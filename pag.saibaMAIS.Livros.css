@@ -1,0 +1,882 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+header .obra-forte {
+  background-color: rgb(207, 0, 0);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px 0px;
+}
+
+header .obra-forte h1 {
+  color: aliceblue;
+  font-size: 2rem;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+header .obra-forte h1 strong {
+  color: aliceblue;
+  font-size: 2rem;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+
+header .imagem-principal .imaegm-com {
+  display: block;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: auto 100%;
+  margin-top: auto;
+  width: 100%;
+  height: 100%;
+  -webkit-user-drag: none;
+}
+
+header .imagem-principal .Imagem-tab{
+    display: none;
+}
+
+
+header .imagem-principal .Imagem-cel{
+    display: none;
+}
+
+
+
+header .cabeçalhocontener {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-around;
+  background-color: rgb(0, 9, 91);
+}
+
+header .cabeçalhocontener .Redes-Social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px;
+}
+
+header .cabeçalhocontener .Redes-Social i {
+  color: rgb(237, 237, 237);
+  font-size: 30px;
+  transition: all 0.05s;
+}
+
+header .cabeçalhocontener .Redes-Social i:hover {
+  color: rgb(87, 85, 195);
+  font-size: 30px;
+  transition: all 0.05s;
+}
+
+.cabeçalhocontener .cabeçalho .dropdown h1,
+i {
+  display: none;
+}
+
+header .cabeçalhocontener .cabeçalho nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+}
+
+header .cabeçalhocontener .cabeçalho nav ul li a {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  color: aliceblue;
+  text-decoration: none;
+  font-size: 30px;
+  background-color: #00095b;
+  border-radius: 5px;
+  padding: 5px;
+  transition: all 0.5s;
+}
+
+header .cabeçalhocontener .cabeçalho nav ul li a:hover {
+  transition: all 0.5s;
+  background-color: rgb(87, 85, 195);
+}
+
+.quintaparte {
+            background-color: #D9D9D9;
+            width: 100%;
+            height: 100%;
+            
+        
+           }
+
+           .quintaparte .todoselementosquintapart{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            margin: 0px 300px;
+            padding: 3rem 0;
+            
+           }
+
+
+          .quintaparte .todoselementosquintapart .quemsomos{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+          }
+
+          .quintaparte .todoselementosquintapart .quemsomos h1{
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 800;
+            font-style: normal;
+            font-size: 3rem;
+            color: #00095b;
+            margin-top: 3rem;
+            margin-bottom: 10px;
+            }
+
+            .quintaparte .todoselementosquintapart .quemsomos h2{
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 800;
+            font-style: normal;
+            font-size: 1.50rem;
+            color: #00095b;
+            margin-bottom: 2rem;
+            }
+         
+
+            .quintaparte .todoselementosquintapart .todososlivros{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+
+
+            .quintaparte .todoselementosquintapart .todososlivros .livro1{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                background-color: #cecece;
+                padding: 10px;
+                border-radius: 5px;
+                cursor: pointer;
+                transition: all .5s;
+            }
+
+            .quintaparte .todoselementosquintapart .todososlivros .livro1:hover{
+                transition: all .5s;
+                box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+                        }
+
+            /* livro em ordem*/
+
+
+            .quintaparte .todoselementosquintapart .todososlivros .livro1 .livroP{
+                width: 150px;
+                height: 200px;
+                background-image: url(./LIVROS/A-VIDA-NÃO-É-UM-JOGO-É-UMA-GUERRA-copiar.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            
+            .quintaparte .todoselementosquintapart .todososlivros .livro1 .livroS{
+                width: 150px;
+                height: 200px;
+                background-image: url(./LIVROS/Eu-vou-te-surpreender-copiar.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            
+            
+            .quintaparte .todoselementosquintapart .todososlivros .livro1 .livroT{
+                width: 150px;
+                height: 200px;
+                background-image: url(./LIVROS/FOCO-FORÇA-E-FÉ-min.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            
+            
+            .quintaparte .todoselementosquintapart .todososlivros .livro1 .livroQ{
+                width: 150px;
+                height: 200px;
+                background-image: url(./LIVROS/HOJE-EU-QUERO-MINHA-VIDA-DE-VOLTA-copiar.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            
+            
+            .quintaparte .todoselementosquintapart .todososlivros .livro1 .livroQUI{
+                width: 150px;
+                height: 200px;
+                background-image: url(./LIVROS/LICOES-QUE-A-VIDA-copiar.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            
+            
+            .quintaparte .todoselementosquintapart .todososlivros .livro1 .livroSE{
+                width: 150px;
+                height: 200px;
+                background-image: url(./LIVROS/LICOES-QUE-A-VIDA-copiar.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            
+            
+            .quintaparte .todoselementosquintapart .todososlivros .livro1 .livroSET{
+                width: 150px;
+                height: 200px;
+                background-image: url(./LIVROS/MEU-VIZINHO-FEITICEIRO.-copiar.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            .quintaparte .todoselementosquintapart .todososlivros .livro1 .livroO{
+                width: 150px;
+                height: 200px;
+                background-image: url(./LIVROS/O-Poder-da-Mulher-Virtuosa-copia.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+
+
+
+            .quintaparte .todoselementosquintapart .todososlivros .livro1 p{
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 800;
+            font-style: normal;
+            font-size: 1rem;
+            width: 150px;
+            text-align: center;
+            margin-top: 10px;
+                
+            }
+
+            .quintaparte .todoselementosquintapart .todososlivros .livro1 p a{
+                text-decoration: none;
+                color: #000000;
+            }
+
+            .todoselementosquintapart .todososlivros .livro1 a button{
+                background-color: rgb(0, 103, 9);
+                width: 100%;
+                padding: 5px 0px;
+                color: #ffffff;
+                font-family: "Roboto", sans-serif;
+                font-optical-sizing: auto;
+                font-weight: 800;
+                font-style: normal;
+                font-size: 1rem;
+                text-decoration: none;
+                border: none;
+                border-radius: 5px;
+                margin-top: 1rem;
+                cursor: pointer;
+            }
+
+            .todoselementosquintapart .todososlivros .livro1 button:hover{
+                transition: all .5s;
+                background-color: rgb(0, 152, 0);
+            }
+
+            .todoselementosquintapart .todososlivros .livro1 a{
+                width: 100%;
+                
+            }
+
+                        footer{
+                background-color: #2b2b2b;
+            }
+
+            footer .footeres{
+                margin: 0px 300px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                padding: 15px;
+                
+            }
+
+            footer .footeres .totosfooter {
+                display: flex;
+                align-items:flex-start;
+                flex-wrap: wrap;
+                gap: 5rem;
+                
+                
+            }
+
+            footer .footeres .totosfooter .sobrenos{
+                width: 200px;
+                
+            }
+
+            footer .footeres .totosfooter .sobrenos h1{
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 800;
+            font-style: normal;
+            font-size: 1.50rem;
+            color: #f0f0f0;
+            margin-bottom: 1rem;
+            }
+
+            footer .footeres .totosfooter .sobrenos h2{
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 1rem;
+            color: #f0f0f0;
+            margin-bottom: 10px;
+            }
+
+            footer .footeres .totosfooter .sobrenos h2 a{
+            text-decoration: none;
+            color: #f0f0f0;
+            }
+
+            footer .footeres .totosfooter .efeito h2 a{
+                background-color: #2b2b2b;
+                padding: 2px 10px;
+                transition: all .5s;
+            }
+
+            footer .footeres .totosfooter .efeito h2 a:hover{
+                background-color: #626262;
+                padding: 2px 10px;
+                transition: all .5s;
+                border-radius: 10px;
+            }
+
+            footer .footeres .linha{
+            width: 100%;
+            height: 1px;
+            background-color: #ffffff;
+            margin-bottom: 2rem;
+            }
+
+            footer .footeres .partefinal{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            }
+
+            footer .footeres .partefinal small{
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            font-size: .80rem;
+            color: #f0f0f0;
+            }
+
+            footer .footeres .partefinal button{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 2px 30px;
+                border-radius: 10px;
+                border: none;
+                background-color: #ffc014;
+                transition: all 0.5s;
+                cursor: pointer;
+
+            }
+
+            footer .footeres .partefinal button:hover{
+                transition: all 0.5s;
+                background-color: #ffdb3c;
+            }
+
+            footer .footeres .partefinal button a{
+            color: #000000;
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            font-size: .80rem;
+            text-decoration: none;
+            }
+
+
+
+@media screen and (max-width: 884px){
+    header .obra-forte h1 {
+    font-size: 1.30rem;
+  }
+
+  header .obra-forte h1 strong {
+    font-size: 1.30rem;
+  }
+
+  header .cabeçalhocontener .Redes-Social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 10px;
+  }
+
+  header .cabeçalhocontener .Redes-Social i {
+    color: rgb(237, 237, 237);
+    font-size: 1.30rem;
+    transition: all 0.05s;
+  }
+
+  header .cabeçalhocontener .Redes-Social i:hover {
+    color: rgb(87, 85, 195);
+    font-size: 1.30rem;
+    transition: all 0.05s;
+  }
+
+  header .cabeçalhocontener .cabeçalho nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  header .cabeçalhocontener .cabeçalho nav ul li a {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    color: aliceblue;
+    text-decoration: none;
+     font-size: 1.30rem;
+    background-color: #00095b;
+    border-radius: 5px;
+    padding: 5px;
+    transition: all 0.5s;
+  }
+
+  header .cabeçalhocontener .cabeçalho nav ul li a:hover {
+    transition: all 0.5s;
+    background-color: rgb(87, 85, 195);
+  }
+
+             .quintaparte .todoselementosquintapart{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            margin: 0px 100px;
+            padding: 3rem 0;
+            
+           }
+    footer .footeres {
+    margin: 0px 100px;
+    flex-direction: column;
+    padding: 15px;
+  }
+
+}
+
+@media screen and (max-width: 834px) {
+  /*ok*/
+}
+@media screen and (max-width: 820px) {
+  /*ok*/
+}
+
+@media screen and (max-width: 800px) {
+  header .obra-forte h1 {
+    font-size: 1.10rem;
+  }
+
+  header .obra-forte h1 strong {
+    font-size: 1.10rem;
+
+  }
+
+    header .cabeçalhocontener .Redes-Social i {
+    font-size: 1.10rem;
+  }
+
+  header .cabeçalhocontener .cabeçalho nav ul li a {
+    font-size: 1.10rem;
+  }
+
+}
+
+@media screen and (max-width: 768px){
+                 .quintaparte .todoselementosquintapart{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            margin: 0px 50px;
+            padding: 3rem 0;
+            
+           }
+    footer .footeres {
+    margin: 0px 50px;
+    flex-direction: column;
+    padding: 15px;
+  }
+}
+
+@media screen and (max-width: 608px){
+    
+    header .obra-forte {
+    padding: 10px 0px;
+}
+
+    header .obra-forte h1 {
+    font-size: 1rem;
+  }
+
+  header .obra-forte h1 strong {
+
+    font-size: 1rem;
+
+  }
+
+    header .cabeçalhocontener .Redes-Social i {
+    font-size: 1rem;
+  }
+
+  header .cabeçalhocontener .cabeçalho nav ul li a {
+    font-size: 1rem;
+  }
+
+    .quintaparte .todoselementosquintapart{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0px 0px;
+    padding: 3rem 10px;
+            
+           }
+  footer .footeres {
+    padding: 0px 10px;
+    margin: 0px 10px;
+    flex-direction: column;
+    padding: 15px;
+  }
+
+}
+
+@media screen and (max-width: 581px) {
+
+  header .obra-forte h1 {
+    font-size: 1.20rem;
+  }
+
+  header .obra-forte h1 strong {
+
+    font-size: 1.20rem;
+
+  }
+
+    header .cabeçalhocontener .Redes-Social i {
+    font-size: 1.20rem;
+  }
+
+
+  header .cabeçalhocontener .Redes-Social {
+    gap: 10px;
+    padding: 0px;
+  }
+
+  header .cabeçalhocontener {
+    justify-content: space-between;
+    background-color: rgb(0, 9, 91);
+    padding: 5px 10px;
+  }
+
+  header .cabeçalhocontener .Redes-Social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0px 10px;
+
+}
+
+  header .imagem-principal .imaegm-com{
+    display: none;
+  }
+
+  header .imagem-principal .Imagem-tab{
+  display: block;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: auto 100%;
+  margin-top: auto;
+  width: 100%;
+  height: 100%;
+  -webkit-user-drag: none;
+  }
+
+  header .imagem-principal .Imagem-cel{
+    display: none;
+  }
+
+  .cabeçalhocontener .cabeçalho .dropdown h1,
+  i {
+    display: flex;
+  }
+
+  header .cabeçalhocontener .cabeçalho nav ul {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0rem;
+    margin-left: 0px;
+  }
+
+  header .cabeçalhocontener .cabeçalho nav ul li a {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 18px;
+    background-color: transparent;
+    border-radius: 0px;
+    padding: 0px;
+    transition: all 0.5s;
+  }
+  .cabeçalho .dropdown {
+    padding: 0 5px;
+    position: relative;
+    z-index: 4;
+
+  }
+
+  .dropdown:hover h1 {
+    border-radius: 5px 5px 0px 0px;
+  }
+
+  .dropdown:hover li {
+    padding: 8px 15px;
+    border-top: 1px #005cd1 solid;
+    width: 200px;
+    height: auto;
+    overflow: auto;
+    opacity: 1;
+  }
+
+  .dropdown h1 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 5px;
+    position: relative;
+    background: #000e8f;
+    color: #fff;
+    font-size: 18px;
+    border: 5px;
+    border-radius: 5px;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.5s linear 0s;
+  }
+
+  .dropdown h1 b {
+    color: #eee;
+  }
+
+  .dropdown ul {
+    width: 100%;
+    display: flex;
+    display: block;
+    position: absolute;
+    list-style: none;
+  }
+
+  .dropdown li {
+    padding: 0px 10px;
+    background: #000e8f;
+    color: #ffffff;
+    text-align: left;
+    border: 0px;
+    width: 100%;
+    height: 0px;
+    overflow: hidden;
+    cursor: pointer;
+    opacity: 0;
+    transition-property: all, background-color;
+    transition-duration: 0.2s, 0.4s;
+  }
+
+  .dropdown li a {
+    text-decoration: none;
+    color: #fff;
+  }
+
+  .dropdown li:hover,
+  .dropdown li.selected {
+    background-color: #005fd9;
+  }
+
+  .dropdown li:last-child {
+    border-radius: 0px 0px 5px 5px;
+  }
+
+  .dropdown li:nth-child(1) {
+    transition-delay: 0s, 0s;
+  }
+
+  .dropdown li:nth-child(2) {
+    transition-delay: 0.1s, 0s;
+  }
+
+  .dropdown li:nth-child(3) {
+    transition-delay: 0.2s, 0s;
+  }
+
+  .dropdown li:nth-child(4) {
+    transition-delay: 0.3s, 0s;
+  }
+
+  .dropdown li:nth-child(5) {
+    transition-delay: 0.4s, 0s;
+  }
+
+    .quintaparte .todoselementosquintapart .quemsomos h1 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    color: #00095b;
+    margin-top: 3rem;
+    margin-bottom: 10px;
+    font-size: 2.5rem;
+  }
+
+  .quintaparte .todoselementosquintapart .quemsomos h2 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 1.3rem;
+    color: #00095b;
+    margin-bottom: 2rem;
+  }
+
+}
+
+@media screen and (max-width: 575px) {
+  /*ok*/
+}
+
+@media screen and (max-width: 573px) {
+  /*ok*/
+}
+
+@media screen and (max-width: 542px) {
+  /*ok*/
+}
+
+@media screen and (max-width: 526px) {
+/*ok*/
+}
+
+@media screen and (max-width: 480px) {
+/*ok*/
+}
+
+@media screen and (max-width: 468px) {
+/*ok*/
+}
+
+@media screen and (max-width: 440px) {
+  /*ok*/
+}
+
+@media screen and (max-width: 428px) {
+  /*ok*/
+}
+
+@media screen and (max-width: 427px) {
+  /*ok*/
+}
+
+@media screen and (max-width: 414px) {
+/**/
+}
+
+@media screen and (max-width: 393px) {
+      header .obra-forte h1 {
+    font-size: 1rem;
+    padding: 0px 5px;
+  }
+
+  header .obra-forte h1 strong {
+
+    font-size: 1rem;
+
+  }
+
+  header .cabeçalhocontener .Redes-Social i{
+  font-size: 1.20rem;
+  }
+  /*ok*/
+}
+@media screen and (max-width: 390px) {
+  /*ok*/
+}
+
+@media screen and (max-width: 379px) {
+  /*ok*/
+}
+
+@media screen and (max-width: 375px) {
+  /*ok*/
+}
+
+
+@media screen and (max-width: 371px){
+  /*ok*/
+}
+
+@media screen and (max-width: 360px){
+    /*ok*/
+
+}
+
+@media screen and (max-width: 320px){
+    /*ok*/
+}
+

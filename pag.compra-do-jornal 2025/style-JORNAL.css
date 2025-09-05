@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+header .obra-forte{
+    background-color: rgb(207, 0, 0);
+    width: 100%;
+    height: 100%;
+}
+
+header .obra-forte h1{
+    color: aliceblue;
+    padding: 5px;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+header .obra-forte h1 strong{
+    color: aliceblue;
+    padding: 5px;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+}
+
+header .imagem-principal{
+    background-image: url(../Imagem/capa-do-site.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 45.5vh;
+    width: 100%;
+}
+
+main .jornal{
+    margin: 0px 300px;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 20px;
+    background-color: rgb(236, 236, 236);
+    padding: 10px;
+
+}
+
+main .jornal img{
+    width: 300px;
+    height: 400px;
+}
+
+main .jornal .textos p{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1rem;
+    color: rgb(45, 45, 45);
+    line-height: 20px;
+    margin-bottom: 2rem;
+    
+}
+
+main .jornal .textos button{
+    padding: 10px;
+    background-color: rgb(11, 121, 1);
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+main .jornal .textos button a{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1.50rem;
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.informaçoes{
+        margin: 0px 300px;
+        
+     }
+
+     .informaçoes .todasinformação{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: row;
+        gap: 1rem;
+        margin-top: 3rem;
+     }
+
+     .informaçoes .todasinformação .informaçao{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: rgb(216, 216, 216);
+        padding: 10px;
+        margin-bottom: 3rem;
+        border-radius: 10px;
+        flex-wrap: wrap;
+     }
+
+
+     .informaçoes .todasinformação .informaçao i{
+        font-size: 5rem;
+     }
+
+     .informaçoes .todasinformação .informaçao h1{
+        font-family: "Roboto", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 800;
+        font-style: normal;
+        font-size: 1.30rem;
+        color: #00095b;
+        text-align: center;
+        margin: 10px 0px;
+        width: 100%;
+     }
+
+     .informaçoes .todasinformação .informaçao p{
+        font-family: "Roboto", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 800;
+        font-style: normal;
+        font-size: 0.80rem;
+        color: #000000;
+        text-align: center;
+     }
+
+          footer{
+                background-color: #2b2b2b;
+            }
+
+            footer .footeres{
+                margin: 0px 300px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                padding: 15px;
+                
+            }
+
+            footer .footeres .totosfooter {
+                display: flex;
+                align-items:flex-start;
+                flex-wrap: wrap;
+                gap: 5rem;
+                
+                
+            }
+
+            footer .footeres .totosfooter .sobrenos{
+                width: 200px;
+                
+            }
+
+            footer .footeres .totosfooter .sobrenos h1{
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 800;
+            font-style: normal;
+            font-size: 1.50rem;
+            color: #f0f0f0;
+            margin-bottom: 1rem;
+            }
+
+            footer .footeres .totosfooter .sobrenos h2{
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 1rem;
+            color: #f0f0f0;
+            margin-bottom: 10px;
+            }
+
+            footer .footeres .totosfooter .sobrenos h2 a{
+            text-decoration: none;
+            color: #f0f0f0;
+            }
+
+            footer .footeres .totosfooter .efeito h2 a{
+                background-color: #2b2b2b;
+                padding: 2px 10px;
+                transition: all .5s;
+            }
+
+            footer .footeres .totosfooter .efeito h2 a:hover{
+                background-color: #626262;
+                padding: 2px 10px;
+                transition: all .5s;
+                border-radius: 10px;
+            }
+
+            footer .footeres .linha{
+            width: 100%;
+            height: 1px;
+            background-color: #ffffff;
+            margin-bottom: 10px;
+            }
+
+            footer .footeres .partefinal{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18rem;
+            }
+
+            footer .footeres .partefinal small{
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            font-size: .80rem;
+            color: #f0f0f0;
+            }
+
+            footer .footeres .partefinal button{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 2px 30px;
+                border-radius: 10px;
+                border: none;
+                background-color: #ffc014;
+                transition: all 0.5s;
+                cursor: pointer;
+
+            }
+
+            footer .footeres .partefinal button:hover{
+                transition: all 0.5s;
+                background-color: #ffdb3c;
+            }
+
+            footer .footeres .partefinal button a{
+            color: #000000;
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            font-size: .80rem;
+            text-decoration: none;
+            }
